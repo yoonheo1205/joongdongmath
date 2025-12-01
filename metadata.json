@@ -1,0 +1,5 @@
+{
+  "name": "Copy of AI Exam Architect",
+  "description": "A sophisticated AI-powered tool designed to generate and analyze high-level Korean language exam questions (CSAT/LEET style) using the Gemini API. It features detailed ontological analysis and logical structuring of texts.",
+  "requestFramePermissions": []
+}
